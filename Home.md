@@ -1,0 +1,3 @@
+Welcome to the TVT-project wiki!
+
+TerraVisionToken token is a new digital currency.  The contract will follow a deflationary trend, this allows an easy and safe profit, in particular the contract foresees a Burn of 7% on each purchase or transfer transaction, so the Total Supply will be less and less and the pieces will acquire more and more value.  (So ​​it can be considered a medium / long-term investment to make significant profit percentages).
